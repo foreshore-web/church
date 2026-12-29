@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T03:34:53.297089+00:00",
+  "title": "Design System: Alder Landing United Church",
+  "extensions": {
+    "colorMeta": {
+      "steeple-blue": {
+        "role": "steeple-blue",
+        "displayName": "Steeple Blue",
+        "canonical": "#173b66",
+        "tonalRamp": [
+          "#0e243e",
+          "#183f6c",
+          "#245b9e",
+          "#2e76cc",
+          "#5d96da",
+          "#8ab4e5",
+          "#bcd4f0",
+          "#eaf2fa"
+        ]
+      },
+      "evening-blue": {
+        "role": "evening-blue",
+        "displayName": "Evening Blue",
+        "canonical": "#0f2949",
+        "tonalRamp": [
+          "#0d243f",
+          "#173e6e",
+          "#215aa1",
+          "#2b74cf",
+          "#5a95dd",
+          "#89b3e7",
+          "#bbd3f1",
+          "#eaf1fb"
+        ]
+      },
+      "ink": {
+        "role": "ink",
+        "displayName": "Ink",
+        "canonical": "#1d2935",
+        "tonalRamp": [
+          "#1b2631",
+          "#2f4256",
+          "#45617d",
+          "#587da2",
+          "#7e9cb9",
+          "#a3b8cc",
+          "#cad6e2",
+          "#eff2f6"
+        ]
+      },
+      "slate": {
+        "role": "slate",
+        "displayName": "Slate",
+        "canonical": "#4b5a69",
+        "tonalRamp": [
+          "#20262d",
+          "#37424d",
+          "#516171",
+          "#687d92",
+          "#8b9cac",
+          "#acb8c3",
+          "#cfd6dd",
+          "#f0f2f4"
+        ]
+      },
+      "morning-mist": {
+        "role": "morning-mist",
+        "displayName": "Morning Mist",
+        "canonical": "#eef3f8",
+        "tonalRamp": [
+          "#162636",
+          "#27425e",
+          "#396189",
+          "#497db1",
+          "#729cc5",
+          "#9ab8d5",
+          "#c5d6e7",
+          "#edf2f8"
+        ]
+      },
+      "pew-line": {
+        "role": "pew-line",
+        "displayName": "Pew Line",
+        "canonical": "#cfdae5",
+        "tonalRamp": [
+          "#1b2632",
+          "#2f4256",
+          "#44617e",
+          "#587da2",
+          "#7e9cb9",
+          "#a2b8cd",
+          "#cad6e2",
+          "#eef2f6"
+        ]
+      },
+      "clapboard-white": {
+        "role": "clapboard-white",
+        "displayName": "Clapboard White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#616161",
+          "#7d7d7d",
+          "#9c9c9c",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Display text."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Headline text."
+      },
+      "scripture": {
+        "displayName": "Scripture",
+        "purpose": "Scripture text."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Body text."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "button",
+        "value": ".2s",
+        "purpose": "Button colour change."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "860px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary Button.",
+      "html": "<button class=\"ds-btn\">Plan your visit</button>",
+      "css": ".ds-btn{font:600 18px/1.2 \"Source Sans 3\",sans-serif;min-height:50px;padding:12px 26px;border:1px solid #173b66;border-radius:3px;cursor:pointer;color:#fff;background:#173b66}.ds-btn:hover,.ds-btn:active{background:#0f2949}.ds-btn:focus-visible{outline:3px solid #173b66;outline-offset:3px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Outline Button.",
+      "html": "<button class=\"ds-btn-o\">Plan your visit</button>",
+      "css": ".ds-btn-o{font:600 18px/1.2 \"Source Sans 3\",sans-serif;min-height:50px;padding:12px 26px;border:1px solid #173b66;border-radius:3px;cursor:pointer;color:#173b66;background:none}.ds-btn-o:hover,.ds-btn-o:active{background:#173b66;color:#fff}.ds-btn-o:focus-visible{outline:3px solid #173b66;outline-offset:3px}"
+    },
+    {
+      "name": "Scripture",
+      "kind": "custom",
+      "refersTo": "scripture",
+      "description": "A verse with its reference.",
+      "html": "<blockquote class=\"ds-v\"><p>Hatred stirreth up strifes: but love covereth all sins.</p><cite>Proverbs 10:12</cite></blockquote>",
+      "css": ".ds-v{margin:0;text-align:center;color:#173b66;font:400 28px/1.35 \"Libre Caslon Text\",Georgia,serif}.ds-v p{margin:0}.ds-v cite{display:block;margin-top:16px;font:400 18px \"Source Sans 3\",sans-serif;color:#4b5a69}"
+    },
+    {
+      "name": "Nav Link",
+      "kind": "nav",
+      "refersTo": "steeple-blue",
+      "description": "Header link.",
+      "html": "<a class=\"ds-n\" href=\"#\">Visit</a>",
+      "css": ".ds-n{color:#173b66;font:400 18px \"Source Sans 3\",sans-serif;text-decoration:none;padding:11px 0;border-bottom:2px solid transparent}.ds-n:hover{border-color:#173b66}.ds-n:focus-visible{outline:3px solid #173b66}"
+    }
+  ],
+  "narrative": {
+    "northStar": "White clapboard, blue sky",
+    "overview": "A clean, traditional church site. White clapboard and clear blue sky set the palette, and scripture gets the largest quiet spaces on the page.\n\nThe page alternates white, pale blue and deep blue sections. Photos are plain rectangles. Nothing decorates the text.",
+    "keyCharacteristics": [
+      "White, pale blue and deep blue sections",
+      "Caslon headings and scripture",
+      "Thin rules between rows",
+      "Verses with wide space around them"
+    ],
+    "rules": [
+      {
+        "name": "The Scripture Rule",
+        "body": "Every verse is quoted exactly from the King James Version and shows its reference below it.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do give each main verse its own section.",
+      "Do keep one filled button per section."
+    ],
+    "donts": [
+      "Don't add bright accent colours or patterns.",
+      "Don't place a verse on top of a photo."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "4d95338ae14c3a4b87063460c76253e4c17321a1c05b84e49d4c3f54c97de217"
+  }
+}

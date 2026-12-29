@@ -1,0 +1,100 @@
+@font-face{font-family:"Libre Caslon Display";font-display:swap;src:url(assets/fonts/libre-caslon-display-400-latin.woff2) format("woff2")}
+@font-face{font-family:"Libre Caslon Text";font-display:swap;src:url(assets/fonts/libre-caslon-text-400-latin.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400 600;font-display:swap;src:url(assets/fonts/source-sans-3-latin.woff2) format("woff2")}
+:root{--deep:#173b66;--night:#0f2949;--ink:#1d2935;--soft:#4b5a69;--pale:#eef3f8;--line:#cfdae5;--white:#fff;--gutter:clamp(20px,6vw,96px);--gap:clamp(64px,8vw,120px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 clamp(17px,.25vw + 16px,20px)/1.6 "Source Sans 3",sans-serif;color:var(--ink);background:var(--white)}
+::selection{background:var(--deep);color:var(--white)}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;color:var(--deep)}
+h1{font-size:clamp(42px,5vw,76px)}h2{font-size:clamp(34px,3.6vw,54px)}
+h3{font:400 clamp(21px,1.6vw,25px)/1.3 "Libre Caslon Text",Georgia,serif;color:var(--deep)}
+p{max-width:62ch;text-wrap:pretty}
+a{color:var(--deep);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+ul,dl{padding:0;list-style:none}b,th,dt{font-weight:600}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-999px;z-index:9;background:var(--white);padding:12px 18px}.skip:focus{left:8px;top:8px}
+.nb{white-space:nowrap}
+.btn{font:600 1em/1.2 "Source Sans 3",sans-serif;display:inline-flex;align-items:center;min-height:50px;padding:12px 26px;border:1px solid var(--deep);border-radius:3px;cursor:pointer;text-decoration:none;color:var(--white);background:var(--deep);transition:background-color .2s,color .2s}
+.btn:hover{background:var(--night)}
+.btn.line{background:none;color:var(--deep)}.btn.line:hover{background:var(--deep);color:var(--white)}
+.btn:disabled{opacity:.4;cursor:not-allowed}.btn.line:disabled:hover{background:none;color:var(--deep)}
+.btn.inv{background:var(--white);color:var(--deep);border-color:var(--white)}.btn.inv:hover{background:var(--pale)}
+.text{font:inherit;color:var(--deep);background:none;border:0;padding:10px 0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;white-space:nowrap}
+.text:hover{text-decoration-thickness:2px}
+.acts{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:30px}
+
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:8px clamp(20px,3vw,44px);padding:16px var(--gutter);min-height:88px}
+.name{display:flex;align-items:center;gap:14px;margin-right:auto;font:400 clamp(19px,1.7vw,25px)/1.2 "Libre Caslon Text",Georgia,serif;color:var(--deep);text-decoration:none}
+.name svg{width:20px;height:32px;flex:none}
+.head nav{display:flex;gap:clamp(20px,2.6vw,40px)}
+.head nav a{padding:11px 0;text-decoration:none;border-bottom:2px solid transparent}
+.head nav a:hover,.head nav [aria-current]{border-color:var(--deep)}
+
+.hero{position:relative;background:linear-gradient(#183d73,#235583 55%,#1b456f);color:var(--white);display:grid;align-items:center;min-height:min(720px,calc(100svh - 88px));overflow:hidden}
+.hero .pic{position:absolute;inset:0 0 0 auto;width:min(68%,1300px);mask:linear-gradient(90deg,#0000,#000 34%)}
+.hero .pic img{object-position:50% 30%}
+.hero .words{position:relative;padding:64px var(--gutter);max-width:calc(var(--gutter) + 640px)}
+.hero h1{color:inherit;max-width:7.6em}.hero p{margin-top:20px;font-size:1.2em;line-height:1.5}
+.hero :focus-visible,.deep :focus-visible,footer :focus-visible{outline-color:var(--white)}
+
+section{padding:var(--gap) var(--gutter)}
+.pale{background:var(--pale)}
+.deep{background:var(--deep);color:var(--white)}.deep h2,.deep h3,.deep a:not(.btn),.deep .text{color:inherit}
+h2+*{margin-top:20px}h1+p{margin-top:16px}
+.lead{font-size:1.15em;line-height:1.55}
+.verse{text-align:center}
+.verse blockquote,.quote{margin:0 auto}
+.verse blockquote p{font:400 clamp(26px,2.9vw,44px)/1.35 "Libre Caslon Text",Georgia,serif;max-width:26em;margin:0 auto;text-wrap:balance;color:var(--deep)}
+.deep.verse blockquote p{color:inherit}
+cite{font-style:normal;display:block;margin-top:16px;color:var(--soft)}.deep cite,footer cite{color:#dbe6f1}
+.verse h2+blockquote{margin-top:28px}
+.day blockquote{min-height:clamp(260px,20vw,300px);display:grid;align-content:center}
+.day .turn{display:flex;justify-content:center;gap:12px 36px;flex-wrap:wrap;margin-top:18px}
+.day .why{margin:14px auto 0;color:#dbe6f1}
+.quote p{font:400 clamp(20px,1.5vw,24px)/1.5 "Libre Caslon Text",Georgia,serif;color:var(--deep)}.quote cite{margin-top:8px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(40px,6vw,104px);align-items:center}
+.two.top{align-items:start}
+.two .pic{aspect-ratio:4/3}.two .quote{margin:30px 0 0}
+.facts{margin-top:28px}
+.facts div{display:grid;grid-template-columns:7em 1fr;gap:0 16px;padding:13px 0;border-top:1px solid var(--line)}
+.facts div:last-child{border-bottom:1px solid var(--line)}
+.facts dt{color:var(--deep);font-variant-numeric:tabular-nums}
+.bar{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:end}.bar .steps{display:flex;gap:12px;margin:0}
+.events{margin-top:32px}
+.events li{display:grid;grid-template-columns:minmax(210px,1fr) 2.4fr auto;gap:4px clamp(20px,4vw,64px);padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.events li:last-child{border-bottom:1px solid var(--line)}
+.date b,.date span{display:block}.events h3+p{margin-top:4px;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(32px,5vw,80px);margin-top:44px}
+.three h3{font-size:clamp(25px,2vw,31px)}.three p{margin-top:12px}.three .quote{margin-top:22px}.three .quote p{font-size:19px;margin:0}
+table{border-collapse:collapse;width:100%}caption{text-align:left;font:400 24px/1.3 "Libre Caslon Text",Georgia,serif;color:var(--deep);margin-bottom:14px}
+th,td{text-align:left;padding:13px 16px 13px 0;border-top:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:1px solid var(--line)}
+th:last-child,td:last-child{text-align:right;padding-right:0;white-space:nowrap}.pale .facts div,.pale th,.pale td,.pale li,.pale details{border-color:#bccbda}
+.map{aspect-ratio:4/3;border:1px solid var(--line)}.map svg{display:block;width:100%;height:100%}
+.stack>*+*{margin-top:18px}.people li+li{margin-top:26px}.people p{margin-top:4px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 0;font:400 21px/1.35 "Libre Caslon Text",Georgia,serif;color:var(--deep)}summary:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}details p{padding-bottom:22px}
+.intro{padding-block:clamp(48px,6vw,88px)}
+.wide{padding:0;height:clamp(260px,38vw,560px)}
+.credits li{padding:14px 0;border-top:1px solid var(--line)}
+
+footer{background:var(--night);color:var(--white)}footer a{color:inherit}
+footer .bless{text-align:center;padding:var(--gap) var(--gutter) clamp(48px,6vw,80px)}
+footer .bless p{font:400 clamp(21px,1.9vw,29px)/1.5 "Libre Caslon Text",Georgia,serif;max-width:34em;margin:0 auto;text-wrap:balance}
+footer .foot{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px clamp(28px,5vw,80px);padding:44px var(--gutter);border-top:1px solid #ffffff38}
+footer .foot a{display:inline-block;padding:7px 0}footer .name{color:inherit;margin:0 0 10px}
+footer .fic{grid-column:1/-1;max-width:none;color:#dbe6f1}
+
+@media (max-width:860px){
+  .head{padding-block:14px;min-height:0}.name{width:100%}.head nav{width:100%;justify-content:space-between}
+  .hero{display:block;min-height:0}.hero .pic{position:relative;width:100%;aspect-ratio:4/3;mask:linear-gradient(#0000,#000 22%)}.hero .pic img{object-position:50% 0}
+  .hero .words{padding:52px var(--gutter) 24px}
+  .two,.three{grid-template-columns:minmax(0,1fr)}.two .pic{order:-1}
+  .events li{grid-template-columns:1fr}.events .text{justify-self:start}.date{display:flex;gap:12px;flex-wrap:wrap}
+  footer .foot{grid-template-columns:1fr 1fr}footer .foot>:first-child{grid-column:1/-1}
+  .day blockquote{min-height:330px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
